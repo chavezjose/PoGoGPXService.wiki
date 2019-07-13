@@ -10,7 +10,8 @@ All the URLs referenced in the documentation have the following base:
 >https://pogo-gpx-service.herokuapp.com/
 
 ## Supported Calls
-Currently the only supported call is for generating GPX files which marks quests that reward the user with a particular pokemon.
+
+# 1. Coordindates in a GPX file.
 
 >https://pogo-gpx-service.herokuapp.com/gpx/quests/{pokedexNumber}/
 
@@ -19,3 +20,15 @@ _pokedexNumber_ will need to be replaced with a valid PokemonGo Pokedex entry nu
 >https://pogo-gpx-service.herokuapp.com/gpx/quests/147/
 
 The above API call will generate a GPX file of locations with Pokestops that gives quests that reward a Dratini (Pokedex #147).
+
+# 2. Coordinates as a plain text list.
+
+>https://pogo-gpx-service.herokuapp.com/txt/quests/{pokedexNumber}/
+
+Example of a return.
+
+>40.575147,-73.965147<br>
+40.743076,-73.913848<br>
+40.832665,-73.935788<br>
+40.728849,-73.876379
+
